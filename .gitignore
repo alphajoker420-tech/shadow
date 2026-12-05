@@ -1,0 +1,38 @@
+# Capture data and evidence may contain cookies, tokens, or other users' PII.
+*.har
+*.pcap
+*.pcapng
+*.sqlite
+*.sqlite3
+**/evidence/**
+!**/evidence/**/
+!**/evidence/**/.gitkeep
+**/screenshots/**
+!**/screenshots/**/
+!**/screenshots/**/.gitkeep
+
+# Harvested secrets / credentials
+loot/*
+!loot/README.md
+*.key
+*.pem
+*.pfx
+*.p12
+id_rsa*
+.env
+.env.*
+
+# Logs and transient output
+logs/*
+!logs/.gitkeep
+*.log
+**/raw/**
+!**/raw/**/
+!**/raw/**/.gitkeep
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
